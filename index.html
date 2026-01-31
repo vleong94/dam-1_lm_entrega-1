@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallumbos Ciruelo - Ropa Interior Masculina</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="header-container">
+            <figure class="brand-logo">
+                <img src="assets/logo.png" alt="Logo de Gallumbos Ciruelo">
+            </figure>
+            
+        </div>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#productos">Productos</a></li>
+            <li><a href="#coleccion">Colección</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+            <li><a href="#sobre-nosotros">Sobre nosotros</a></li>
+        </ul>
+    </nav>
+
+    <main>
+
+        <section id="sobre-nosotros">
+            <h2>Sobre Gallumbos Ciruelo</h2>
+            <p>
+                Somos una marca comprometida con la <strong>calidad y el bienestar</strong> del hombre moderno. En Gallumbos Ciruelo, diseñamos ropa interior que combina la elegancia clásica con la ergonomía contemporánea.
+            </p>
+            <p>
+                Nuestro público objetivo son hombres que no solo buscan una prenda funcional, sino una experiencia de <strong>confort superior</strong> durante todo el día. Lo que nos diferencia es nuestro proceso de fabricación artesanal y el uso de fibras naturales que respetan la piel.
+            </p>
+        </section>
+
+        <section id="productos" class="product-collection">
+            <h2>Nuestra Colección</h2>
+            <div class="grid-container">
+                <article class="product-item">
+                    <img src="assets/pack-boxer.png" alt="Modelo Bóxer Algodón Premium">
+                    <h3>Bóxer Algodón Premium</h3>
+                    <p>Corte clásico con ajuste elástico reforzado para máxima durabilidad.</p>
+                    <span class="price">15,99€</span>
+                </article>
+
+                <article class="product-item">
+                    <img src="assets/boxer-sport.png" alt="Modelo Trunks Deportivos">
+                    <h3>Trunks Deportivos</h3>
+                    <p>Tejido transpirable ideal para actividades de alta intensidad.</p>
+                    <span class="price">18,50€</span>
+                </article>
+
+                <article class="product-item">
+                    <img src="assets/slip.png" alt="Modelo Slip Ergonómico">
+                    <h3>Slip Ergonómico</h3>
+                    <p>Diseño minimalista que ofrece libertad total de movimiento.</p>
+                    <span class="price">12,00€</span>
+                </article>
+            </div>
+        </section>
+
+        <section class="featured-box">
+            <h2>Nuestra Garantía</h2>
+            <div class="highlight-card">
+                <p><strong>Algodón 100% natural:</strong> Todas nuestras prendas están certificadas para garantizar que solo las fibras más puras toquen tu piel.</p>
+            </div>
+        </section>
+
+        <section id="contacto">
+            <h2>Contacta con nosotros</h2>
+            <form action="#" method="post">
+                <div class="form-group">
+                    <label for="nombre">Nombre:</label>
+                    <input type="text" id="nombre" name="nombre" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Correo electrónico:</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="consulta">Tipo de consulta:</label>
+                    <select id="consulta" name="consulta">
+                        <option value="informacion">Información de productos</option>
+                        <option value="pedidos">Estado del pedido</option>
+                        <option value="sugerencias">Sugerencias</option>
+                        <option value="otros">Otros</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="mensaje">Mensaje:</label>
+                    <textarea id="mensaje" name="mensaje" rows="5" required></textarea>
+                </div>
+
+                <button type="submit">Enviar consulta</button>
+            </form>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Gallumbos Ciruelo. Todos los derechos reservados.</p>
+    </footer>
+
+</body>
+</html>

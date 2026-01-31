@@ -1,0 +1,233 @@
+/* ==========================================================================
+   VARIABLES CSS
+   ========================================================================== */
+:root {
+    /* Colores Principales */
+    --primary-color: #0a2c47;    /* Mosaic Blue (Elegancia) */
+    --accent-color: #194260;     /* Catalina Blue */
+    --bg-light: #f4f7f6;        /* Fondo suave */
+    --bg-white: #ffffff;
+    --text-main: #333333;
+    --text-muted: #666666;
+    --border-color: #e6dac7;     /* Vintage Lace */
+    
+    /* Espaciados */
+    --space-sm: 8px;
+    --space-md: 16px;
+    --space-lg: 32px;
+    --container-width: 1100px;
+}
+
+/* ==========================================================================
+   ESTILOS BASE
+   ========================================================================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; /* Aplicación global del modelo de caja */
+}
+
+body {
+    font-family: 'Inter', -apple-system, sans-serif;
+    line-height: 1.6;
+    color: var(--text-main);
+    background-color: var(--bg-light);
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+/* ==========================================================================
+   HEADER
+   ========================================================================== */
+.brand-logo img {
+    
+    width: 180px; 
+    max-width: 100%;  
+    height: auto;
+    display: block;
+    margin: 0 auto;
+    padding: var(--space-sm);
+}
+
+/* ==========================================================================
+   NAVEGACIÓN
+   ========================================================================== */
+nav {
+    background-color: var(--primary-color);
+    padding: var(--space-sm);
+}
+
+nav ul {
+    list-style: none;
+    display: flex; 
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: var(--space-md);
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 0.9rem;
+    padding: 5px 10px;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: var(--border-color);
+}
+
+/* ==========================================================================
+   CONTENIDO PRINCIPAL
+   ========================================================================== */
+main {
+    max-width: var(--container-width);
+    margin: var(--space-lg) auto;
+    padding: 0 var(--space-md);
+}
+
+section {
+    margin-bottom: var(--space-lg);
+}
+
+h2 {
+    border-left: 4px solid var(--primary-color);
+    padding-left: var(--space-sm);
+    margin-bottom: var(--space-md);
+    color: var(--primary-color);
+}
+
+/* ==========================================================================
+   PRODUCTOS
+   ========================================================================== */
+.product-collection.grid-container {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-md);
+}
+
+.product-item {
+    background: var(--bg-white);
+    padding: var(--space-md);
+    border: 1px solid #eee;
+    text-align: center;
+    transition: transform 0.3s;
+}
+
+.producto-card img {
+    width: 100%;          
+    height: 300px;        
+    object-fit: cover;    
+    object-position: center; 
+    border-radius: 4px;
+}
+
+.product-item h3 {
+    margin-bottom: var(--space-sm);
+}
+
+.price {
+    display: block;
+    font-weight: bold;
+    font-size: 1.2rem;
+    color: var(--accent-color);
+    margin-top: var(--space-sm);
+}
+
+/* ==========================================================================
+   SECCIÓN DESTACADA
+   ========================================================================== */
+.featured-box {
+    margin: var(--space-lg) 0;
+}
+
+.highlight-card {
+    
+    background-color: var(--border-color); 
+    border: 3px dashed var(--primary-color); 
+    padding: 25px;                            
+    margin: 20px 0;                          
+    border-radius: 8px;
+    text-align: center;
+}
+
+/* ==========================================================================
+   FORMULARIO DE CONTACTO
+   ========================================================================== */
+form {
+    background: var(--bg-white);
+    padding: var(--space-lg);
+    border-radius: 4px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+.form-group {
+    margin-bottom: var(--space-md);
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+button[type="submit"] {
+    background-color: var(--primary-color);
+    color: white;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 1rem;
+    width: 100%;
+}
+
+button[type="submit"]:hover {
+    background-color: var(--accent-color);
+}
+
+/* ==========================================================================
+   FOOTER
+   ========================================================================== */
+footer {
+    background-color: #222;
+    color: #eee;
+    text-align: center;
+    padding: var(--space-lg);
+    margin-top: var(--space-lg);
+}
+
+/* ==========================================================================
+   MEDIA QUERIES
+   ========================================================================== */
+@media (min-width: 768px) {
+    
+   .product-collection.grid-container {
+        flex-direction: row;
+        justify-content: space-between;
+    }
+
+   .product-item {
+        flex: 1;
+    }
+
+   .product-item:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    }
+    
+    button[type="submit"] {
+        width: auto;
+    }
+}
